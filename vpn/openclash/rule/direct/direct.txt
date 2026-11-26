@@ -74,7 +74,6 @@ payload:
 - DOMAIN-SUFFIX,tmall.com
 
 # Zesen Server
-- DOMAIN-SUFFIX,zesen.fun
 - DOMAIN-SUFFIX,zezecool.com
 
 # Cloudflare CN
