@@ -1,4 +1,8 @@
 payload:
+
+# --- z-server ---
+- DOMAIN-SUFFIX,zesen.fun
+
 # --- plex ---
 - DOMAIN-SUFFIX,plex.media
 - DOMAIN-SUFFIX,plexusercontent.com
