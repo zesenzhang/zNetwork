@@ -18,7 +18,10 @@ payload:
 - DOMAIN-SUFFIX,steamusercontent.com
 # Steam 游戏官网（部分游戏页面）
 - DOMAIN-SUFFIX,steamgames.com
+
+# Steam 中继服务器
 - DOMAIN-SUFFIX,steampowered.com
+- DOMAIN-SUFFIX,steamchina.com
 
 # 负责社区图片、UI 静态资源与图像分发
 - DOMAIN-SUFFIX,steamstatic.com
