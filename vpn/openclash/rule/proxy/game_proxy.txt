@@ -1,5 +1,32 @@
 payload:
 
+# --- 游戏 ---
+- DOMAIN-SUFFIX,nintendo.com
+- DOMAIN-SUFFIX,nintendo.net
+- DOMAIN-SUFFIX,ea.com
+- DOMAIN-SUFFIX,quadspinner.com
+
+# Steam 商店 / 社区（推荐：PROXY）
+###############################################
+# Steam 社区（创意工坊、截图、讨论区）
+- DOMAIN-SUFFIX,steamcommunity.com
+# Steam 聊天
+- DOMAIN-SUFFIX,steam-chat.com
+# Steam TV
+- DOMAIN-SUFFIX,steam.tv
+# Steam 用户资源
+- DOMAIN-SUFFIX,steamusercontent.com
+# Steam 游戏官网（部分游戏页面）
+- DOMAIN-SUFFIX,steamgames.com
+- DOMAIN-SUFFIX,steampowered.com
+
+# 负责社区图片、UI 静态资源与图像分发
+- DOMAIN-SUFFIX,steamstatic.com
+- DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
+- DOMAIN-SUFFIX,steamcdn-a.akamai.net
+- DOMAIN-SUFFIX,fastly.steamstatic.com
+- DOMAIN-SUFFIX,cdn.cloudflare.steamstatic.com
+
 # Relic（英雄连、战锤40K等）
 # Relic Online
 - DOMAIN-SUFFIX,reliclink.com
