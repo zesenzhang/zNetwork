@@ -27,10 +27,15 @@ payload:
 - DOMAIN-SUFFIX,fastly.steamstatic.com
 - DOMAIN-SUFFIX,cdn.cloudflare.steamstatic.com
 
-# Relic（英雄连、战锤40K等）
-# Relic Online
+#英雄连
 - DOMAIN-SUFFIX,reliclink.com
 - DOMAIN-SUFFIX,relic.com
+- DOMAIN-SUFFIX,companyofheroes.com
+- PROCESS-NAME,RelicCoH3.exe
+- PROCESS-NAME,RelicCoH2.exe
+- PROCESS-NAME,RelicCOH.exe
+
+# Relic（战锤40K）
 - DOMAIN-SUFFIX,companyofheroes.com
 - DOMAIN-SUFFIX,epicgames.com
 - DOMAIN-SUFFIX,epicgames.dev
