@@ -23,9 +23,6 @@ payload:
 - DOMAIN-SUFFIX,csdnimg.cn
 - DOMAIN-SUFFIX,1panel.cn
 
-# Apple China
-- DOMAIN-SUFFIX,apple.com.cn
-
 # Feishu
 - DOMAIN-SUFFIX,feishu.cn
 
@@ -75,6 +72,7 @@ payload:
 
 # Zesen Server
 - DOMAIN-SUFFIX,zezecool.com
+- DOMAIN-SUFFIX,superz.fun
 
 # Cloudflare CN
 - DOMAIN-SUFFIX,cloudflare-cn.com
@@ -140,3 +138,112 @@ payload:
 
 # 红警重聚未来
 - DOMAIN-SUFFIX,gamesurge.net
+
+
+# ============================================================
+# Apple - 中国大陆苹果生态基础服务
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Apple 官方网站及基础服务
+# ------------------------------------------------------------
+- DOMAIN,apple.com.cn
+- DOMAIN-SUFFIX,apple.com.cn
+- DOMAIN-SUFFIX,apple.com
+- DOMAIN-SUFFIX,cdn-apple.com
+
+# ------------------------------------------------------------
+# 2. Apple Account / 身份认证
+# ------------------------------------------------------------
+- DOMAIN,account.apple.com
+- DOMAIN,appleid.cdn-apple.com
+- DOMAIN,idmsa.apple.com
+- DOMAIN,gsa.apple.com
+
+# ------------------------------------------------------------
+# 3. App Store / iTunes / 应用下载
+# ------------------------------------------------------------
+- DOMAIN-SUFFIX,apps.apple.com
+- DOMAIN-SUFFIX,itunes.apple.com
+- DOMAIN,itunes.apple.com
+- DOMAIN-SUFFIX,mzstatic.com
+
+# ------------------------------------------------------------
+# 4. iCloud 中国区及基础云服务
+# ------------------------------------------------------------
+- DOMAIN-SUFFIX,icloud.com.cn
+- DOMAIN-SUFFIX,apzones.com
+- DOMAIN-SUFFIX,icloud.com
+- DOMAIN-SUFFIX,icloud.apple.com
+- DOMAIN-SUFFIX,icloud-content.com
+- DOMAIN-SUFFIX,apple-cloudkit.com
+- DOMAIN-SUFFIX,apple-livephotoskit.com
+- DOMAIN-SUFFIX,gc.apple.com
+- DOMAIN-SUFFIX,iwork.apple.com
+
+# ------------------------------------------------------------
+# 5. Apple Push Notification Service (APNs)
+# ------------------------------------------------------------
+- DOMAIN-SUFFIX,push.apple.com
+
+# ------------------------------------------------------------
+# 6. iMessage / FaceTime / 通信基础设施
+# ------------------------------------------------------------
+- DOMAIN-SUFFIX,ess.apple.com
+- DOMAIN-SUFFIX,identity.apple.com
+
+# ------------------------------------------------------------
+# 7. 系统激活 / 恢复 / 时间同步
+# ------------------------------------------------------------
+- DOMAIN,albert.apple.com
+- DOMAIN,captive.apple.com
+- DOMAIN,gs.apple.com
+- DOMAIN,humb.apple.com
+- DOMAIN,static.ips.apple.com
+- DOMAIN,time.apple.com
+- DOMAIN,time-ios.apple.com
+- DOMAIN,time-macos.apple.com
+
+# ------------------------------------------------------------
+# 8. iOS / macOS / watchOS 系统更新
+# ------------------------------------------------------------
+- DOMAIN,appldnld.apple.com
+- DOMAIN,gdmf.apple.com
+- DOMAIN,gg.apple.com
+- DOMAIN,mesu.apple.com
+- DOMAIN,oscdn.apple.com
+- DOMAIN,osrecovery.apple.com
+- DOMAIN,swcdn.apple.com
+- DOMAIN,swdist.apple.com
+- DOMAIN,swdownload.apple.com
+- DOMAIN,swscan.apple.com
+- DOMAIN,updates.cdn-apple.com
+- DOMAIN,updates-http.cdn-apple.com
+- DOMAIN,xp.apple.com
+
+# ------------------------------------------------------------
+# 9. 证书验证
+# ------------------------------------------------------------
+- DOMAIN,certs.apple.com
+- DOMAIN,crl.apple.com
+- DOMAIN,ocsp.apple.com
+- DOMAIN,ocsp2.apple.com
+- DOMAIN,ocsp.digicert.cn
+- DOMAIN,valid.apple.com
+
+# ------------------------------------------------------------
+# 10. Siri / Spotlight / 搜索
+# ------------------------------------------------------------
+- DOMAIN,guzzoni.apple.com
+- DOMAIN-SUFFIX,smoot.apple.com
+
+# ------------------------------------------------------------
+# 11. Apple Maps / 地图基础服务
+# ------------------------------------------------------------
+- DOMAIN-SUFFIX,maps.apple.com
+- DOMAIN-SUFFIX,apple-mapkit.com
+
+# ------------------------------------------------------------
+# 12. Apple Pay / 支付相关
+# ------------------------------------------------------------
+- DOMAIN-SUFFIX,apple-pay.com
