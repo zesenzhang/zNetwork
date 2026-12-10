@@ -1,7 +1,35 @@
 payload:
 
 # --- z-server ---
-- DOMAIN-SUFFIX,zesen.fun
+#- DOMAIN-SUFFIX,zesen.fun
+
+
+# ============================================================
+# Apple News - 境外新闻服务
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Apple News 主域名
+# ------------------------------------------------------------
+- DOMAIN-SUFFIX,apple.news
+
+# ------------------------------------------------------------
+# 2. Apple News 内容及边缘服务
+# 以下为待实际流量验证的候选域名
+# ------------------------------------------------------------
+- DOMAIN,news-edge.apple.com
+- DOMAIN,news-events.apple.com
+- DOMAIN,news-client.apple.com
+- DOMAIN,news-todayconfig-edge.apple.com
+- DOMAIN,newsletter-edge.apple.com
+
+# ============================================================
+# 注意：
+# 不要添加 DOMAIN-SUFFIX,apple.com
+# 不要添加 DOMAIN-SUFFIX,icloud.com
+# 不要添加 DOMAIN-SUFFIX,itunes.apple.com
+# 不要把整个 Apple 生态交给默认代理
+# ============================================================
 
 # --- plex ---
 - DOMAIN-SUFFIX,plex.media
