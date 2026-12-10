@@ -149,8 +149,6 @@ payload:
 # ------------------------------------------------------------
 - DOMAIN,apple.com.cn
 - DOMAIN-SUFFIX,apple.com.cn
-- DOMAIN-SUFFIX,apple.com
-- DOMAIN-SUFFIX,cdn-apple.com
 
 # ------------------------------------------------------------
 # 2. Apple Account / 身份认证
